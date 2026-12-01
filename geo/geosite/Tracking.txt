@@ -1,7 +1,7 @@
 # NAME: Tracking
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:46:33
-# TOTAL: 527
+# UPDATED: 2026-11-30 07:27:32
+# TOTAL: 528
 +.adjust.com
 +.ads.linkedin.com
 +.airpr.com
@@ -38,6 +38,8 @@
 +.nnm-club.cc
 +.nnm-club.info
 +.nr-data.net
++.opentracker.xyz
++.opentrackr.org
 +.pardot.com
 +.parrable.com
 +.peckservers.com
@@ -91,6 +93,7 @@
 +.wowanalytics.co.uk
 +.xwt-classics.net
 +.yuwabits.net
++.zer0day.ch
 +.zone-torrent.net
 +.zoomanalytics.co
 0123456789nonexistent.com
@@ -249,7 +252,6 @@ opentor.org
 opentracker.acgnx.com
 opentracker.acgnx.se
 opentracker.io
-opentrackr.org
 oscar.reyesleon.xyz
 p2p.0g.cx
 p2p.publictracker.xyz
@@ -432,7 +434,6 @@ tracker.netmap.top
 tracker.nighthawk.pw
 tracker.open-internet.nl
 tracker.openbittorrent.com
-tracker.opentrackr.org
 tracker.picotorrent.one
 tracker.pirateparty.gr
 tracker.plx.im
