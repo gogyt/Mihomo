@@ -1,6 +1,6 @@
 # NAME: Tracking
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-30 07:27:32
+# UPDATED: 2026-12-02 22:41:51
 # TOTAL: 528
 +.adjust.com
 +.ads.linkedin.com
