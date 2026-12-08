@@ -202,6 +202,13 @@ weatherkit.apple.com
 www.apple.com
 www.apple.com.edgekey.net.globalredir.akadns.net
 xp.apple.com
+amp-api-edge.music.apple.com
+amp-api.music.apple.com
+js-cdn.music.apple.com
+music.apple.com
+musicstatus.music.apple.com
+play.music.apple.com
+speedysub.music.apple.com
 certs-lb.apple.com.akadns.net
 certs.apple.com
 crl-lb.apple.com.akadns.net
@@ -291,12 +298,5 @@ cdn-cn4.apple-mapkit.com
 +.researchkit.com.cn
 +.swiftui.cn
 +.swiftui.com.cn
-amp-api-edge.music.apple.com
-amp-api.music.apple.com
-js-cdn.music.apple.com
-music.apple.com
-musicstatus.music.apple.com
-play.music.apple.com
-speedysub.music.apple.com
 amp-api.podcasts.apple.com
 podcasts.apple.com
