@@ -1,6 +1,6 @@
 # NAME: Speedtest
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 17:00:26
+# UPDATED: 2026-12-14 15:16:56
 # TOTAL: 4373
 +.07internet.ro
 +.099.net.il
