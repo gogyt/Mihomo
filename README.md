@@ -29,7 +29,7 @@
 
 ---
 
--  ## ⚡ Mihomo通用yaml模板
+## ⚡ Mihomo通用yaml模板
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;配置模板适用于Mihomo内核的代理程序，如OpenClash、Nikki、Merlinclash、Clash Verge等，可直接导入模板使用或稍加改动即可。
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✔️ 配置模板最多采用了五层策略架构，层次功能分明，故转层负责检测和确保地区节点可用，地区策略层负责节点选择的形式，节点选择方式有均衡、自动、smart、手动，所有故障转移均不直接选择最底层节点，而是地区策略组之间故障转移，如：故转手动→全球手动→地区策略→负载均衡or自动（或smart）or手动→机场节点，“全球手动”可自定义选择喜欢的地区策略或单一节点，当"全球手动"的节点失联时，自动切换至可用节点，闲时几乎不产生代理流量，**${\color{red}\text{并支持仅内核裸跑}}$**，响应迅速，可实现无感内外网和长时免维护。
@@ -56,7 +56,7 @@
 
 ---
 
--  ## ⚓ 特殊设置
+## ⚓ 特殊设置
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;在家庭网络中，常常有部分设备不需要科学代理，旁路由比较好设置，只需让需要代理设备的网关指向旁路由，不需代理的默认指向主路由即可；但也有设备仅少量代理需求，其余不走科学代理。特别是主路由比较特殊，既要少量代理，又要大部分直连，比如NAS仅需要docker镜像库、Emby海报刮削等少量科学代理，其余都走直连的情况，可以利用规则先后顺序正则匹配的特点来实现部分代理的要求，按先后顺序匹配指令，如果上位规则没有匹配上，则匹配下一项规则。根据这一特点，先将这类设备IP 与MAC地址绑定，以及设置主路由DHCP范围（即不代理的IP范围），再将不需代理的设备IP匹配走直连，其次让部分需要代理的设备IP 匹配Proxy规则，最后让部分需要代理的设备IP匹配走直连，将其放置在规则集的最前端即可。以下规则示例抛砖引玉：
 
 <details>
@@ -85,6 +85,13 @@ rules:
 ```
 </details>
                      
+---
+
+## 🔯 控制面板
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;推荐使用zashboard控制面板插件，由于隐藏了较多的策略组，所以在控制面板中不会显示，但可以在zashboard控制面板中查看和连通性测试，如下图：
+[查看大图](https://raw.githubusercontent.com/gogyt/Qure/refs/heads/master/IconSet/zashboard.png)<br>
+![Image text](https://raw.githubusercontent.com/gogyt/Qure/refs/heads/master/IconSet/zashboard.png)<br>
+
 ---
 
 > [!WARNING]
