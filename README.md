@@ -88,8 +88,8 @@ rules:
 ---
 
 ## 🔯 关于控制面板
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;推荐使用Zashboard控制面板插件，由于配置中隐藏了较多不常用策略组，所以在控制面板中不会显示，但可以通过Zashboard控制面板中各显示的策略组查看和操作隐藏的策略组和节点组，如下图：
-[查看大图](https://raw.githubusercontent.com/gogyt/Qure/refs/heads/master/IconSet/zashboard.png)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;推荐使用[Zashboard](https://github.com/Zephyruso/zashboard)控制面板插件，由于配置中隐藏了较多不常用策略组和接电阻，所以在控制面板中不会显示，但可以通过Zashboard控制面板中各显示的策略组查看和操作隐藏的策略组和节点组。
+<br>
 ![Image text](https://raw.githubusercontent.com/gogyt/Qure/refs/heads/master/IconSet/zashboard.png)<br>
 
 ---
