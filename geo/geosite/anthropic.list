@@ -1,4 +1,3 @@
-servd-anthropic-website.b-cdn.net
 +.ant.dev
 +.anthropic.com
 +.anthropic.team
@@ -19,3 +18,4 @@ servd-anthropic-website.b-cdn.net
 +.claudeusercontent.com
 http-intake.logs.us5.datadoghq.com
 o1158394.ingest.us.sentry.io
+servd-anthropic-website.b-cdn.net
