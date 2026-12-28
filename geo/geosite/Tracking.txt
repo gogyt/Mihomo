@@ -1,7 +1,7 @@
 # NAME: Tracking
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-26 14:53:21
-# TOTAL: 352
+# UPDATED: 2026-12-28 05:40:24
+# TOTAL: 359
 +.004430.xyz
 +.0123456789nonexistent.com
 +.213891.xyz
@@ -163,6 +163,10 @@ chihaya.toss.li
 data-bg.net
 data.mistat.xiaomi.com
 dht.bt251.com
+dht.ftorrent.com
+dht.libtorrent.org
+dht.transmissionbt.com
+dht.wifi.pps.univ-paris-diderot.fr
 evan.im
 exodus.desync.com
 flash.sec.miui.com
@@ -209,6 +213,9 @@ retracker.spark-rostov.ru
 retracker.telecom.by
 retracker.x2k.ru
 retracker01-msk-virt.corbina.net
+router.bittorrent.com
+router.bt.ouinet.work
+router.utorrent.com
 safebrowsing.googleapis-cn.com
 safebrowsing.googleapis.com
 safebrowsing.urlsec.qq.com
