@@ -1261,6 +1261,7 @@
 +.ads-api-o.api.leiniao.com
 +.ads-api-t.my7v.com
 +.ads-api.duolingo.com
++.ads-api.tiktok.com
 +.ads-api.vivo.com
 +.ads-dra.platform.hihonorcloud.com
 +.ads-drcn.platform.hihonorcloud.com
@@ -1284,6 +1285,7 @@
 +.ads-monitoring.shziyi.com
 +.ads-o.res.leiniao.com
 +.ads-pixiv.net
++.ads-sg.tiktok.com
 +.ads-shopping.shouqianba.com
 +.ads-splash-i1.xhscdn.com
 +.ads-splash-i2.xhscdn.com
@@ -1341,6 +1343,7 @@
 +.ads.sina.com
 +.ads.skktec.com
 +.ads.sohu.com
++.ads.tiktok.com
 +.ads.trafficjunky.net
 +.ads.uc.cn
 +.ads.union.jd.com
@@ -1703,7 +1706,6 @@
 +.analytics.skywt.cn
 +.analytics.sve.cc
 +.analytics.thinkingcloud.net
-+.analytics.tiktok.com
 +.analytics.umetrip.com
 +.analytics.umetrip.com.c.vedcdnlb.com
 +.analytics.vk.com
@@ -1943,7 +1945,6 @@
 +.apps5.oingo.com
 +.appsdt.com
 +.appsentry-eu-ali.closeli.com
-+.appsflyersdk.com
 +.appstore-trace-h5sdk.vivo.com.cn
 +.appstore.cdn.pandora.xiaomi.com
 +.appstore.pandora.xiaomi.com
@@ -2885,7 +2886,6 @@
 +.datanine.com.cn
 +.datarangers-event.myrightone.com
 +.datas.tianqistatic.com
-+.datayi.cn
 +.dazhantai.com
 +.dbzolzzy7s.com
 +.dc-dragate-cn.heytapmobi.com
@@ -3632,7 +3632,6 @@
 +.geofence.sys.miui.com
 +.gepush.com
 +.gestrauss.shop
-+.getsentry.com
 +.getui.cn
 +.getui.com
 +.getui.net
@@ -3688,7 +3687,6 @@
 +.gid.tapapis.cn
 +.gie0izinx.com
 +.gimg.baidu.com
-+.gio.ren
 +.giocdn.com
 +.gj8ph3gw8z.com
 +.gjapplog.uc.cn
@@ -3783,8 +3781,6 @@
 +.grituals.shop
 +.gromore.pangolin-sdk-toutiao.com.230b2a2545cfa773.queniuck.com
 +.gromore.pangolin-sdk-toutiao.com.bytedns1.com
-+.growin.cn
-+.growingio.cn
 +.growingio.com
 +.grs-dbankcloud-com-dra.appacc-region.dbankedge.cn
 +.grs-dbankcloud-com-dra.appacc.dbankedge.cn
@@ -6825,10 +6821,6 @@
 +.security.browser.miui.com
 +.seed2.getsession.org
 +.seeder.igetget.com
-+.segment.com
-+.segment.io
-+.segmenthub.com
-+.segmentify.com
 +.seiya.tantanapp.com
 +.sellfox.com
 +.senbiaojita.com
@@ -6850,7 +6842,6 @@
 +.sentry-1536568448.cn-northwest-1.elb.amazonaws.com.cn
 +.sentry-26.meitu.com
 +.sentry-ali.cvtapi.com
-+.sentry-cdn.com
 +.sentry-cn.cs.pudutech.com
 +.sentry-eden.sysop.duowan.com
 +.sentry-fe.yuanfudao.com
@@ -6886,7 +6877,6 @@
 +.sentry.d.mi.com
 +.sentry.d.xiaomi.net
 +.sentry.deemos.com
-+.sentry.dev
 +.sentry.deyecloud.com
 +.sentry.dhgate.com
 +.sentry.duozhuayu.net
@@ -6902,7 +6892,6 @@
 +.sentry.gryphline.com
 +.sentry.guangyapan.com
 +.sentry.huxiu.com
-+.sentry.io
 +.sentry.ituchong.com
 +.sentry.jingyunyilian.com
 +.sentry.joybest.com.cn
@@ -7239,7 +7228,6 @@
 +.static.flv.uuzuonline.com
 +.static.g.iqiyi.com
 +.static.gaomaer.cn
-+.static.hotjar.com
 +.static.ichehome.com
 +.static.javhd.com
 +.static.paddlewaver.com
@@ -9299,6 +9287,7 @@ bianxian.com
 bid.shanghailingye.cn
 bj-td-menta-01-callback.advlion.com
 bj.ad.track.66mobi.com
+bjuser.jpush.cn
 bloodhound.spotify.com
 books-analytics-events.apple.com
 boost-cmp.hismarttv.com
@@ -9337,6 +9326,8 @@ cdn.hpplay.com.cn
 cdn.iads.unitychina.cn
 cdn.liftoff-creatives.io
 cdn.ynuf.aliapp.org
+ce3e75d5-ipv6.jpush.cn
+ce3e75d5.jpush.cn
 cfg.imtt.qq.com
 chat1.jd.com
 cheka.biz.weibo.com
@@ -9367,6 +9358,7 @@ commercial.shouji.360.cn
 conf.hpplay.cn
 config.chsmarttv.com
 config.inmobi.com
+config.jpush.cn
 config.unityads.unity3d.com
 cpc-service-square.aiclk.com
 cpro.baidustatic.com
@@ -9500,6 +9492,7 @@ ifacelog.iqiyi.com
 ifs.tanx.com
 ii.gdt.qq.com
 im-x.jd.com
+im64.jpush.cn
 image-ad.sm.cn
 image.hpplay.cn
 images.outbrainimg.com
@@ -9524,9 +9517,7 @@ irc.qubiankeji.com
 ixav-cse.avlyun.com
 iyfbodn.com
 janapi.jd.com
-jiguang.cn
 jp.ad.gameley.com
-jpush.cn
 jpush.html5.qq.com
 jpush.io
 jswebcollects.kugou.com
@@ -9794,6 +9785,7 @@ rtlog3-applog.fqnovel.com
 rtlog5-applog-hl.fqnovel.com
 rtlog5-applog.fqnovel.com
 s.amazon-adsystem.com
+s.jpush.cn
 s1.cdn-sg.advlion.com
 s8t.teads.tv
 saad.ms.zhangyue.net
@@ -9871,6 +9863,7 @@ shihuo-new.log.shihuocdn.cn
 shihuo.log.shihuocdn.cn
 shouji.sogou.com
 sigmob.com
+sis-ipv6.jpush.cn
 skdisplay.jd.com
 sl.hpplay.cn
 slb-p2p.vcloud.ks-live.com
@@ -9882,6 +9875,8 @@ sngmta.qq.com
 snowflake.qq.com
 srch-telemeter10.g.smailru.net
 ssapi.anythinktech.com
+ssp-sdk-api.jiguang.cn
+ssp-sdk-status.jiguang.cn
 ssp.cloooud.com
 stacks.vk-portal.net
 staging-notify.sec.miui.com
@@ -9892,9 +9887,11 @@ static.ads-twitter.com
 static.fancyapi.com
 statichf.shihuocdn.cn
 statics.woozooo.com
+stats-ipv6.jpush.cn
 stats.avito.ru
 stats.dahlmessenger.com
 stats.dev.telega.info
+stats.jpush.cn
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
@@ -9979,6 +9976,7 @@ tracker.gitee.com
 tracking-adnet.vivo.com.cn
 tracking.miui.com
 tracking.rus.miui.com
+tsis.jpush.cn
 tstatic.66mobi.com
 tuiguang.meitu.com
 tvapp.hpplay.cn
@@ -10013,6 +10011,7 @@ update0.aiclk.com
 upgrade-update.hismarttv.com
 uranus.jd.com
 us.l.qq.com
+user.jpush.cn
 usr-api.aiclk.com
 utoken.umeng.com
 v.110route.cn
